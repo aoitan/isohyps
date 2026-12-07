@@ -243,3 +243,7 @@ Legacy モードは Controller ランタイムと以下の点で異なります:
 - `budget_exceeded` によるフェイルセーフな部分出力の仕組みがありません。
 
 新規の利用は推奨しません。Controller ランタイムを使用してください。
+
+## ライセンス
+
+[MIT](LICENSE)
