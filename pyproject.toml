@@ -3,6 +3,7 @@ name = "isohyps"
 version = "0.1.0"
 description = "Recursive Language Model based project analyzer"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.10"
 dependencies = [
     "google-genai",
